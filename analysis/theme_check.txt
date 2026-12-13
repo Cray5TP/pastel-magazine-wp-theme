@@ -1,0 +1,33 @@
+PASS style.css header: Theme Name
+PASS style.css header: Theme URI
+PASS style.css header: Author
+PASS style.css header: Description
+PASS style.css header: Version
+PASS style.css header: License
+PASS style.css header: License URI
+PASS style.css header: Text Domain
+PASS style.css header: Requires at least
+PASS style.css header: Requires PHP
+PASS style.css header: Tested up to
+PASS index.php exists
+PASS functions.php exists
+PASS license.txt exists
+PASS screenshot.png is 1200x900  1200x900
+PASS php -l functions.php  ok
+PASS php -l index.php  ok
+PASS uses wp_head()
+PASS uses wp_footer()
+PASS uses body_class()
+PASS uses wp_body_open()
+PASS uses language_attributes()
+PASS uses skip link
+PASS uses add_theme_support title-tag
+PASS uses add_theme_support automatic-feed-links
+PASS uses comment-reply enqueue
+PASS no eval/base64_decode/exec
+PASS ABSPATH guard in every php
+PASS text domain is only pastel-magazine  {'pastel-magazine'}
+PASS no Korean text, domains or tracking ids in code  []
+PASS no unescaped `echo $var` (heuristic)  []
+PASS no inline <script> tags in templates
+32 passed, 0 failed

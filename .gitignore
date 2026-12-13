@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+node_modules/
+*.zip
+.DS_Store
+analysis/_tmp/

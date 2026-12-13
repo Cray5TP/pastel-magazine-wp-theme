@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-14",
+  "runs_per_cell": 3,
+  "machine": "Windows-11-10.0.26300-SP0",
+  "base": "WordPress Playground (local, PHP 8.3)",
+  "pages": {
+    "home-mobile": {
+      "median": {
+        "performance": 65,
+        "accessibility": 96,
+        "best_practices": 100,
+        "seo": 92,
+        "page_weight_kb": 229.4,
+        "requests": 17,
+        "requests_external": 1,
+        "lcp_ms": 2242,
+        "tbt_ms": 1866,
+        "cls": 0,
+        "fcp_ms": 1702
+      },
+      "runs": [
+        {
+          "performance": 65,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 92,
+          "page_weight_kb": 229.4,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 2264,
+          "tbt_ms": 1973,
+          "cls": 0,
+          "fcp_ms": 1711
+        },
+        {
+          "performance": 69,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 92,
+          "page_weight_kb": 229.4,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 2205,
+          "tbt_ms": 1866,
+          "cls": 0,
+          "fcp_ms": 1696
+        },
+        {
+          "performance": 65,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 229.4,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 2242,
+          "tbt_ms": 1496,
+          "cls": 0,
+          "fcp_ms": 1702
+        }
+      ]
+    },
+    "home-desktop": {
+      "median": {
+        "performance": 80,
+        "accessibility": 96,
+        "best_practices": 100,
+        "seo": 100,
+        "page_weight_kb": 236.5,
+        "requests": 17,
+        "requests_external": 1,
+        "lcp_ms": 598,
+        "tbt_ms": 412,
+        "cls": 0,
+        "fcp_ms": 487
+      },
+      "runs": [
+        {
+          "performance": 85,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 236.5,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 572,
+          "tbt_ms": 322,
+          "cls": 0,
+          "fcp_ms": 477
+        },
+        {
+          "performance": 80,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 236.5,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 598,
+          "tbt_ms": 412,
+          "cls": 0,
+          "fcp_ms": 487
+        },
+        {
+          "performance": 75,
+          "accessibility": 96,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 236.5,
+          "requests": 17,
+          "requests_external": 1,
+          "lcp_ms": 606,
+          "tbt_ms": 543,
+          "cls": 0,
+          "fcp_ms": 489
+        }
+      ]
+    },
+    "post-mobile": {
+      "median": {
+        "performance": 94,
+        "accessibility": 97,
+        "best_practices": 100,
+        "seo": 100,
+        "page_weight_kb": 894.6,
+        "requests": 13,
+        "requests_external": 3,
+        "lcp_ms": 1692,
+        "tbt_ms": 219,
+        "cls": 0,
+        "fcp_ms": 1692
+      },
+      "runs": [
+        {
+          "performance": 94,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.6,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 1692,
+          "tbt_ms": 193,
+          "cls": 0,
+          "fcp_ms": 1692
+        },
+        {
+          "performance": 94,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.6,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 1689,
+          "tbt_ms": 219,
+          "cls": 0,
+          "fcp_ms": 1689
+        },
+        {
+          "performance": 86,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.6,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 1692,
+          "tbt_ms": 415,
+          "cls": 0,
+          "fcp_ms": 1692
+        }
+      ]
+    },
+    "post-desktop": {
+      "median": {
+        "performance": 96,
+        "accessibility": 97,
+        "best_practices": 100,
+        "seo": 100,
+        "page_weight_kb": 894.4,
+        "requests": 13,
+        "requests_external": 3,
+        "lcp_ms": 489,
+        "tbt_ms": 142,
+        "cls": 0,
+        "fcp_ms": 489
+      },
+      "runs": [
+        {
+          "performance": 96,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.4,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 494,
+          "tbt_ms": 142,
+          "cls": 0,
+          "fcp_ms": 494
+        },
+        {
+          "performance": 95,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.4,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 480,
+          "tbt_ms": 158,
+          "cls": 0,
+          "fcp_ms": 480
+        },
+        {
+          "performance": 99,
+          "accessibility": 97,
+          "best_practices": 100,
+          "seo": 100,
+          "page_weight_kb": 894.4,
+          "requests": 13,
+          "requests_external": 3,
+          "lcp_ms": 489,
+          "tbt_ms": 0,
+          "cls": 0,
+          "fcp_ms": 489
+        }
+      ]
+    }
+  },
+  "css": {
+    "style_css_bytes": 33328,
+    "style_css_gzip_bytes": 7808
+  },
+  "theme_files": {
+    "functions.php": 25358,
+    "index.php": 13870,
+    "license.txt": 17984,
+    "screenshot.png": 354310,
+    "style.css": 33328
+  }
+}

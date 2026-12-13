@@ -1,0 +1,233 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Pastel Magazine 3.0.3\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: pastel-magazine\n"
+
+#: functions.php:25
+msgid "Main menu"
+msgstr ""
+#: functions.php:46
+msgid "Right sidebar"
+msgstr ""
+#: functions.php:46
+msgid "Stacks below the profile card. Good for the BGM player, categories and recent posts."
+msgstr ""
+#: functions.php:47
+msgid "Below hero (home)"
+msgstr ""
+#: functions.php:47
+msgid "Shown as cards right under the hero banner. Good for notices or an intro."
+msgstr ""
+#: functions.php:48
+msgid "Footer column 1"
+msgstr ""
+#: functions.php:49
+msgid "Footer column 2"
+msgstr ""
+#: functions.php:50
+msgid "Footer column 3"
+msgstr ""
+#: functions.php:254
+msgid "Pastel Magazine"
+msgstr ""
+#: functions.php:255
+msgid "Notes on the anime, games and stories I love"
+msgstr ""
+#: functions.php:256
+msgid "✦ BLOG & MAGAZINE"
+msgstr ""
+#: functions.php:263
+msgid "Your Name"
+msgstr ""
+#: functions.php:264
+msgid "Write a short intro here.\nTwo lines look best."
+msgstr ""
+#: functions.php:266
+msgid "I write about what I like and keep each post up to date. If something changes, I edit the post and show the updated date at the top."
+msgstr ""
+#: functions.php:290
+msgid "Pastel Magazine Theme"
+msgstr ""
+#: functions.php:293
+msgid "Site title (shown in the hero)"
+msgstr ""
+#: functions.php:294
+msgid "Subtitle"
+msgstr ""
+#: functions.php:295
+msgid "Small text above the title (empty = hidden)"
+msgstr ""
+#: functions.php:296
+msgid "Show hero banner"
+msgstr ""
+#: functions.php:297
+msgid "Show hero on every page (off = home only)"
+msgstr ""
+#: functions.php:298
+msgid "Hero image vertical position (0 = top, 100 = bottom)"
+msgstr ""
+#: functions.php:299
+msgid "Show profile card in the sidebar"
+msgstr ""
+#: functions.php:300
+msgid "Profile name"
+msgstr ""
+#: functions.php:301
+msgid "Profile text"
+msgstr ""
+#: functions.php:302
+msgid "Show author box under posts"
+msgstr ""
+#: functions.php:303
+msgid "Author box text"
+msgstr ""
+#: functions.php:304
+msgid "Contact page URL (empty = no \"Report a mistake\" link)"
+msgstr ""
+#: functions.php:305
+msgid "Footer text (empty = automatic copyright line)"
+msgstr ""
+#: functions.php:313
+msgid "Hero image (landscape, 1920x800 or larger; empty = pastel gradient)"
+msgstr ""
+#: functions.php:314
+msgid "Profile picture (square)"
+msgstr ""
+#: functions.php:315
+msgid "Left side decoration (optional, tall transparent PNG; wide screens only)"
+msgstr ""
+#: functions.php:316
+msgid "Right side decoration (optional, tall transparent PNG; wide screens only)"
+msgstr ""
+#: functions.php:352
+msgid "Featured"
+msgstr ""
+#: functions.php:356
+msgid "Post"
+msgstr ""
+#: functions.php:371
+msgctxt "characters read per minute"
+msgid "1000"
+msgstr ""
+#: functions.php:380
+msgid "Posts"
+msgstr ""
+#: functions.php:381
+msgid "Categories"
+msgstr ""
+#: functions.php:382
+msgid "Comments"
+msgstr ""
+#: functions.php:391
+msgid "Search"
+msgstr ""
+#: functions.php:392
+msgid "Search…"
+msgstr ""
+#: functions.php:400
+msgid "Home"
+msgstr ""
+#: functions.php:418
+msgid "Comments %s"
+msgstr ""
+#: functions.php:427
+msgid "Leave a comment"
+msgstr ""
+#: functions.php:427
+msgid "Submit"
+msgstr ""
+#: functions.php:459
+msgid "BGM Player (YouTube)"
+msgstr ""
+#: functions.php:462
+msgid "Add one YouTube URL per line and it plays in the sidebar. Remembers the track and position across pages."
+msgstr ""
+#: functions.php:477
+msgid "Play"
+msgstr ""
+#: functions.php:477
+msgid "Pause"
+msgstr ""
+#: functions.php:481
+msgid "Press play"
+msgstr ""
+#: functions.php:485
+msgid "Previous track"
+msgstr ""
+#: functions.php:487
+msgid "Next track"
+msgstr ""
+#: functions.php:499
+msgid "Title"
+msgstr ""
+#: functions.php:503
+msgid "YouTube URLs (one per line)"
+msgstr ""
+#: functions.php:508
+msgid "Hide the video and show only the controls (not recommended by YouTube policy)"
+msgstr ""
+#: functions.php:544
+msgid "Contents"
+msgstr ""
+#: index.php:31
+msgid "Skip to content"
+msgstr ""
+#: index.php:64
+msgid "Toggle night mode"
+msgstr ""
+#: index.php:72
+msgid "Hero banner"
+msgstr ""
+#: index.php:118
+msgid "Updated"
+msgstr ""
+#: index.php:121
+msgid "%s min read"
+msgstr ""
+#: index.php:139
+msgid "About the author"
+msgstr ""
+#: index.php:145
+msgid "Report a mistake"
+msgstr ""
+#: index.php:169
+msgid "Post navigation"
+msgstr ""
+#: index.php:171
+msgid "Previous"
+msgstr ""
+#: index.php:176
+msgid "Next"
+msgstr ""
+#: index.php:190
+msgid "Page not found."
+msgstr ""
+#: index.php:197
+msgid "Latest posts"
+msgstr ""
+#: index.php:200
+msgid "Search results for \"%s\""
+msgstr ""
+#: index.php:230
+msgid "Read the post"
+msgstr ""
+#: index.php:238
+msgid "More posts"
+msgstr ""
+#: index.php:286
+msgid "No results found."
+msgstr ""
+#: index.php:286
+msgid "No posts yet."
+msgstr ""
+#: index.php:296
+msgid "Sidebar"
+msgstr ""
+#: index.php:331
+msgid "Recent posts"
+msgstr ""
+#: index.php:357
+msgid "Back to top"
+msgstr ""

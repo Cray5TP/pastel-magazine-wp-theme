@@ -1,0 +1,235 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Pastel Magazine 3.0.3\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: pastel-magazine\n"
+
+#: functions.php:25
+msgid "Main menu"
+msgstr "상단 메뉴"
+#: functions.php:46
+msgid "Right sidebar"
+msgstr "오른쪽 사이드바"
+#: functions.php:46
+msgid "Stacks below the profile card. Good for the BGM player, categories and recent posts."
+msgstr "프로필 카드 아래에 쌓입니다. BGM 플레이어, 카테고리, 최근 글 위젯을 추천합니다."
+#: functions.php:47
+msgid "Below hero (home)"
+msgstr "배너 아래 (첫 화면)"
+#: functions.php:47
+msgid "Shown as cards right under the hero banner. Good for notices or an intro."
+msgstr "메인 배너 바로 아래에 카드처럼 가로로 나열됩니다. 공지나 소개글에 좋습니다."
+#: functions.php:48
+msgid "Footer column 1"
+msgstr "푸터 1칸"
+#: functions.php:49
+msgid "Footer column 2"
+msgstr "푸터 2칸"
+#: functions.php:50
+msgid "Footer column 3"
+msgstr "푸터 3칸"
+#: functions.php:254
+msgid "Pastel Magazine"
+msgstr "파스텔 매거진"
+#: functions.php:255
+msgid "Notes on the anime, games and stories I love"
+msgstr "내가 좋아하는 애니와 게임, 이야기를 기록하는 곳"
+#: functions.php:256
+msgid "✦ BLOG & MAGAZINE"
+msgstr "✦ BLOG & MAGAZINE"
+#: functions.php:263
+msgid "Your Name"
+msgstr "이름"
+#: functions.php:264
+msgid "Write a short intro here.\nTwo lines look best."
+msgstr "여기에 짧은 소개를 적어요.\n두 줄이 가장 예뻐요."
+#: functions.php:266
+msgid "I write about what I like and keep each post up to date. If something changes, I edit the post and show the updated date at the top."
+msgstr "좋아하는 것을 직접 겪어 보고 기록해요. 정보가 바뀌면 글을 고친 뒤 위에 업데이트 날짜를 남겨요."
+#: functions.php:290
+msgid "Pastel Magazine Theme"
+msgstr "파스텔 매거진 테마"
+#: functions.php:293
+msgid "Site title (shown in the hero)"
+msgstr "블로그 제목"
+#: functions.php:294
+msgid "Subtitle"
+msgstr "소제목"
+#: functions.php:295
+msgid "Small text above the title (empty = hidden)"
+msgstr "배너 위 작은 문구 (비우면 숨김)"
+#: functions.php:296
+msgid "Show hero banner"
+msgstr "메인 배너 표시"
+#: functions.php:297
+msgid "Show hero on every page (off = home only)"
+msgstr "모든 페이지에 배너 표시 (끄면 첫 화면만)"
+#: functions.php:298
+msgid "Hero image vertical position (0 = top, 100 = bottom)"
+msgstr "배너 이미지 세로 위치 (0=위, 100=아래)"
+#: functions.php:299
+msgid "Show profile card in the sidebar"
+msgstr "사이드바 프로필 카드 표시"
+#: functions.php:300
+msgid "Profile name"
+msgstr "프로필 이름"
+#: functions.php:301
+msgid "Profile text"
+msgstr "프로필 소개"
+#: functions.php:302
+msgid "Show author box under posts"
+msgstr "글 아래 글쓴이 상자 표시"
+#: functions.php:303
+msgid "Author box text"
+msgstr "글쓴이 상자 문구"
+#: functions.php:304
+msgid "Contact page URL (empty = no \"Report a mistake\" link)"
+msgstr "문의 페이지 주소 (비우면 '오류 알리기' 링크 숨김)"
+#: functions.php:305
+msgid "Footer text (empty = automatic copyright line)"
+msgstr "푸터 문구 (비우면 자동 저작권 표기)"
+#: functions.php:313
+msgid "Hero image (landscape, 1920x800 or larger; empty = pastel gradient)"
+msgstr "메인 배너 이미지 (가로형 권장 1920×800 이상, 비우면 파스텔 그라데이션)"
+#: functions.php:314
+msgid "Profile picture (square)"
+msgstr "프로필 사진 (정사각형)"
+#: functions.php:315
+msgid "Left side decoration (optional, tall transparent PNG; wide screens only)"
+msgstr "화면 왼쪽 장식 (선택 · 세로형 배경 투명 PNG · 넓은 화면만)"
+#: functions.php:316
+msgid "Right side decoration (optional, tall transparent PNG; wide screens only)"
+msgstr "화면 오른쪽 장식 (선택 · 세로형 배경 투명 PNG · 넓은 화면만)"
+#: functions.php:352
+msgid "Featured"
+msgstr "추천"
+#: functions.php:356
+msgid "Post"
+msgstr "글"
+#: functions.php:371
+msgctxt "characters read per minute"
+msgid "1000"
+msgstr "600"
+#: functions.php:380
+msgid "Posts"
+msgstr "글"
+#: functions.php:381
+msgid "Categories"
+msgstr "카테고리"
+#: functions.php:382
+msgid "Comments"
+msgstr "댓글"
+#: functions.php:391
+msgid "Search"
+msgstr "검색"
+#: functions.php:392
+msgid "Search…"
+msgstr "작품 이름으로 검색"
+#: functions.php:400
+msgid "Home"
+msgstr "홈"
+#: functions.php:418
+msgid "Comments %s"
+msgstr "댓글 %s"
+#: functions.php:427
+msgid "Leave a comment"
+msgstr "댓글 남기기"
+#: functions.php:427
+msgid "Submit"
+msgstr "등록"
+#: functions.php:459
+msgid "BGM Player (YouTube)"
+msgstr "BGM 플레이어 (유튜브)"
+#: functions.php:462
+msgid "Add one YouTube URL per line and it plays in the sidebar. Remembers the track and position across pages."
+msgstr "유튜브 음악 주소를 한 줄에 하나씩 넣으면 사이드바에서 재생됩니다. 페이지를 옮겨도 곡과 위치를 기억합니다."
+#: functions.php:477
+msgid "Play"
+msgstr "재생"
+#: functions.php:477
+msgid "Pause"
+msgstr "일시정지"
+#: functions.php:481
+msgid "Press play"
+msgstr "재생 버튼을 눌러주세요"
+#: functions.php:485
+msgid "Previous track"
+msgstr "이전 곡"
+#: functions.php:487
+msgid "Next track"
+msgstr "다음 곡"
+#: functions.php:499
+msgid "Title"
+msgstr "제목"
+#: functions.php:503
+msgid "YouTube URLs (one per line)"
+msgstr "유튜브 주소 (한 줄에 하나)"
+#: functions.php:508
+msgid "Hide the video and show only the controls (not recommended by YouTube policy)"
+msgstr "영상 숨기고 재생바만 표시 (유튜브 정책상 권장하지 않음)"
+#: functions.php:544
+msgid "Contents"
+msgstr "목차"
+#: index.php:31
+msgid "Skip to content"
+msgstr "본문 바로가기"
+#: index.php:64
+msgid "Toggle night mode"
+msgstr "밤하늘 모드 전환"
+#: index.php:72
+msgid "Hero banner"
+msgstr "메인 배너"
+#: index.php:118
+msgid "Updated"
+msgstr "업데이트"
+#: index.php:121
+msgid "%s min read"
+msgstr "약 %s분 읽기"
+#: index.php:139
+msgid "About the author"
+msgstr "글쓴이"
+#: index.php:145
+msgid "Report a mistake"
+msgstr "오류 알리기"
+#: index.php:169
+msgid "Post navigation"
+msgstr "이전 글과 다음 글"
+#: index.php:171
+msgid "Previous"
+msgstr "이전 글"
+#: index.php:176
+msgid "Next"
+msgstr "다음 글"
+#: index.php:190
+msgid "Page not found."
+msgstr "찾으시는 페이지가 없어요."
+#: index.php:197
+msgid "Latest posts"
+msgstr "최신 글"
+#: index.php:200
+msgid "Search results for \"%s\""
+msgstr "\"%s\" 검색 결과"
+#: index.php:230
+msgid "Read the post"
+msgstr "읽으러 가기"
+#: index.php:238
+msgid "More posts"
+msgstr "모아보기"
+#: index.php:286
+msgid "No results found."
+msgstr "검색 결과가 없어요."
+#: index.php:286
+msgid "No posts yet."
+msgstr "아직 글이 없어요."
+#: index.php:296
+msgid "Sidebar"
+msgstr "사이드바"
+#: index.php:331
+msgid "Recent posts"
+msgstr "최근 글"
+#: index.php:357
+msgid "Back to top"
+msgstr "맨 위로"
