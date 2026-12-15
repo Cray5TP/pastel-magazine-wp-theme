@@ -23,6 +23,12 @@
 <p align="center"><img src="assets/demo.gif" alt="실제 데모 사이트 스크롤: 홈, 목차가 있는 글, 밤하늘 모드" width="720"></p>
 <p align="center"><sub>실제 데모 사이트(WordPress Playground, 로컬)를 녹화한 거예요. 가짜 화면은 없어요.</sub></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+
+같은 데모 글 8개의 첫 화면을 기본 Twenty Twenty-Five 테마(왼쪽)와 Pastel Magazine(오른쪽)으로 보여 줘요. 둘 다 WordPress Playground로 띄웠어요. `python analysis/before_after.py`로 다시 만들어요.
+
 ## 🤔 왜 만들었나요
 
 작은 잡지처럼 보이면서도 글 읽기를 방해하지 않는 블로그 테마가 필요했어요. 읽기 좋은 글 화면, 스스로 만들어지는 목차, 글이 최신인지 알려 주는 "업데이트" 날짜가 핵심이에요. 제 블로그에서 쓰던 테마에서 개인 정보를 모두 걷어내고 영어 기본값을 붙여 공개했어요. 템플릿 파일은 `index.php` 하나, 스타일시트도 하나, 필수 플러그인은 없어요.

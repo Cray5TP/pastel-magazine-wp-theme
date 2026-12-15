@@ -23,6 +23,12 @@
 <p align="center"><img src="assets/demo.gif" alt="Scrolling the real demo site: home, a post with the table of contents, night mode" width="720"></p>
 <p align="center"><sub>A recording of the real demo site (WordPress Playground, local). Nothing is mocked.</sub></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+The same 8 demo posts, first screen, under the stock Twenty Twenty-Five theme (left) and under Pastel Magazine (right), both served by WordPress Playground. Regenerate with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 I wanted a blog theme that looks like a small magazine but stays out of the way: readable posts, a contents list that builds itself, and a visible "Updated" date so readers know a post is current. This is the theme I extracted from my own blog, cleaned of everything personal and given English defaults. It has one template file (`index.php`), one stylesheet and no required plugins.
