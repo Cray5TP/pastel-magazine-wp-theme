@@ -23,6 +23,35 @@
 <p align="center"><img src="assets/demo.gif" alt="Scrolling the real demo site: home, a post with the table of contents, night mode" width="720"></p>
 <p align="center"><sub>A recording of the real demo site (WordPress Playground, local). Nothing is mocked.</sub></p>
 
+## 🙋 New here?
+
+WordPress is the most common tool for running a blog, and a "theme" is the file set that decides how the blog looks. `Pastel Magazine` is a free theme with a soft magazine look: the newest post is shown big, the others as cards, a table of contents builds itself inside long posts, and a visible "Updated" date tells readers the post is current. There is also a dark mode. It is for bloggers who want a clean, fast, readable site without installing many plug-ins. The headline "7.6 KB of CSS" is the size of the one file that styles the whole site (about the size of a short email). Small means pages load quickly. The scores out of 100 come from Google's free Lighthouse test.
+
+### 📖 Words used here
+
+- **WordPress / theme**: blog software, and the add-on package that sets its looks and layout.
+- **CSS / stylesheet / gzipped**: the file that holds colours, sizes and spacing; "gzipped" is its size after compression, which is what a visitor actually downloads.
+- **KB (kilobyte)**: a unit of file size. 1 KB is about a thousand characters.
+- **PHP / template (`index.php`)**: the programming language WordPress runs on, and the file that builds each page.
+- **jQuery / page builder**: a common helper script, and a plug-in for drag-and-drop page design. This theme needs neither.
+- **Plug-in / widget**: an add-on for WordPress, and a small box of content (such as a sidebar element).
+- **Customizer**: WordPress's settings screen where you change the title, picture and texts of the theme.
+- **Table of contents / H2 heading / anchor**: an automatic list of sections; H2 is the second-level heading; an anchor is a link that jumps to a section.
+- **Sticky post**: a post you pinned so it always comes first.
+- **Night mode / `localStorage`**: a dark colour scheme, and the place in your browser where the choice is remembered.
+- **Lighthouse**: a free test from Google that scores a web page out of 100 for speed, accessibility, good practice and search-engine basics.
+- **Performance / Accessibility / Best practices / SEO**: the four Lighthouse scores: speed, ease of use for people with disabilities, safe and modern coding, and friendliness to search engines.
+- **LCP / CLS**: Largest Contentful Paint is how long the main content takes to appear; Cumulative Layout Shift is how much the page jumps around while loading (0 means it does not).
+- **Requests / weight**: how many files the page asks for, and how many kilobytes it downloads in total.
+- **Mobile / desktop preset**: Lighthouse pretending to be a phone with a slow connection, or a computer.
+- **Median of 3**: the middle result of three runs.
+- **Total blocking time / backdrop blur / WASM**: time the page is frozen while loading; a frosted-glass effect; a way to run programs like PHP inside the browser (used here to host the demo).
+- **FSE / `theme.json`**: WordPress's newer block-based theme system, which this theme does not use.
+- **`.pot` / `.po` / `.mo` / text domain**: files that hold translations of the theme's texts, and the name that ties them to this theme.
+- **GPL**: the open-source licence that WordPress themes must use; you may use and change the theme freely.
+- **CDN (jsDelivr)**: a public server that delivers shared files such as fonts.
+- **Screen reader**: software that reads a page aloud for blind users.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -90,6 +119,8 @@ This creates 8 demo posts with self-drawn images. Requirements: WordPress 6.0+, 
 | Post, desktop | 96 | 97 | 100 | 100 | 894 KB | 13 | 489 ms | 0 |
 
 `style.css` is 33,328 bytes (7,808 gzipped). The post is heavier because the demo featured images are 1200 px wide.
+
+**How to read the numbers.** Lighthouse scores run from 0 to 100, and higher is better: 90 and above is generally considered good, 50 to 89 needs work, and below 50 is poor. Here the post page scores 94 to 100, which is good, and the home page on a mobile preset scores 65 for performance, which is middling (see Limits for the caveat that it ran on a slow local test server). LCP: lower is better; about 2.5 s or less is a good value. CLS: 0 is perfect; above about 0.1 means the page visibly jumps. Weight and requests: fewer and smaller is faster. The stylesheet at 7.6 KB gzipped is very small.
 
 **How measured:** 2026-12-14, Windows 11 PC, Lighthouse in headless Chrome, 3 runs per cell, medians. The site is the demo content served by WordPress Playground (PHP 8.3, WASM) on `127.0.0.1`. Reproduce: start the demo server, then `python analysis/measure.py` (see its docstring for the env vars). Raw runs are in [`analysis/results.json`](analysis/results.json), the approximate Theme Check output in [`analysis/theme_check.txt`](analysis/theme_check.txt).
 
