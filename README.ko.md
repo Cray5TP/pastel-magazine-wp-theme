@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="Pastel Magazine: 데모 사이트의 데스크톱·모바일 실제 화면" width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="Pastel Magazine: 데모 사이트의 데스크톱·모바일 실제 화면" width="100%"></p>
 
 <p align="center">
 <img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-blue">
@@ -18,14 +18,14 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/lighthouse.png" alt="데모 홈과 글 화면의 Lighthouse 점수" width="100%"></p>
+<p align="center"><img src="assets/lighthouse.ko.png" alt="데모 홈과 글 화면의 Lighthouse 점수" width="100%"></p>
 
 <p align="center"><img src="assets/demo.gif" alt="실제 데모 사이트 스크롤: 홈, 목차가 있는 글, 밤하늘 모드" width="720"></p>
 <p align="center"><sub>실제 데모 사이트(WordPress Playground, 로컬)를 녹화한 거예요. 가짜 화면은 없어요.</sub></p>
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="전후 비교" width="100%"></p>
 
 같은 데모 글 8개의 첫 화면을 기본 Twenty Twenty-Five 테마(왼쪽)와 Pastel Magazine(오른쪽)으로 보여 줘요. 둘 다 WordPress Playground로 띄웠어요. `python analysis/before_after.py`로 다시 만들어요.
 
@@ -45,7 +45,7 @@
 | 사용자 정의하기 | 제목, 소제목, 배너 이미지(비우면 파스텔 그라데이션), 프로필 카드, 글쓴이 문구, 푸터 문구 |
 | 번역 | 기본 영어, 한국어(`ko_KR`) 포함, 다른 언어는 `.pot` 사용 |
 
-<p align="center"><img src="assets/features.png" alt="데모 사이트 잘라낸 화면: 카드 목록, 목차, 업데이트 날짜, 글쓴이 상자, 사이드바" width="100%"></p>
+<p align="center"><img src="assets/features.ko.png" alt="데모 사이트 잘라낸 화면: 카드 목록, 목차, 업데이트 날짜, 글쓴이 상자, 사이드바" width="100%"></p>
 
 ## 🚀 설치
 
@@ -73,8 +73,8 @@ npx @wp-playground/cli server --blueprint demo/blueprint.json \
 
 <table>
 <tr>
-<td align="center"><img src="assets/lighthouse.png" width="440"><br><sub><b>그림 1</b> Lighthouse 모바일: 글 94 / 97 / 100 / 100, 홈 65 / 96 / 100 / 92 (성능 / 접근성 / 권장사항 / SEO)</sub></td>
-<td align="center"><img src="assets/features.png" width="440"><br><sub><b>그림 2</b> 데모 사이트에서 잘라낸 다섯 가지 구성 요소</sub></td>
+<td align="center"><img src="assets/lighthouse.ko.png" width="440"><br><sub><b>그림 1</b> Lighthouse 모바일: 글 94 / 97 / 100 / 100, 홈 65 / 96 / 100 / 92 (성능 / 접근성 / 권장사항 / SEO)</sub></td>
+<td align="center"><img src="assets/features.ko.png" width="440"><br><sub><b>그림 2</b> 데모 사이트에서 잘라낸 다섯 가지 구성 요소</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="assets/shots/home-desktop.png" width="440"><br><sub><b>그림 3</b> 홈 화면 1440x900 (데모 내용)</sub></td>

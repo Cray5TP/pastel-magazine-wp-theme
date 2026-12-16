@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:640px;padding:56px 64px;display:grid;grid-template-columns:1fr 1.18fr;gap:44px;align-items:center}
+h1{font:800 54px/1.04 Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.015em;margin:20px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--lav),var(--teal));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 19px/1.45 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-secondary);max-width:470px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.stage{position:relative;height:470px}
+.browser{position:absolute;left:0;top:0;width:640px;height:420px;overflow:hidden;border-radius:14px}
+.browser .bar{height:30px;display:flex;align-items:center;gap:7px;padding:0 12px;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#3a3a3a}
+.browser img{display:block;width:640px;height:390px;object-fit:cover;object-position:top}
+.phone{position:absolute;right:-4px;top:58px;width:190px;height:392px;border-radius:28px;border:6px solid #2c2c2c;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.badge{position:absolute;left:14px;bottom:10px;font:600 12px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:#0b0c0e;background:var(--good);padding:5px 9px;border-radius:6px}
+</style><style>body{word-break:keep-all}</style></head><body><div class="frame">
+<div>
+  <div class="eyebrow">wp-content/themes/pastel-magazine</div>
+  <h1>CSS <em id="kb">&nbsp;</em>로 만든<br>매거진 테마.</h1>
+  <p class="sub">독립형 파스텔 워드프레스 테마예요. 카드 그리드, 자동 목차, 수정일, 저자 상자, 다크 모드를 갖췄어요. 빌더도 jQuery도 없어요.</p>
+  <div class="chips">
+    <span class="chip"><span class="dot" style="background:var(--good)"></span>접근성 <small id="a11y"></small></span>
+    <span class="chip"><span class="dot" style="background:var(--good)"></span>권장 사항 <small id="bp"></small></span>
+    <span class="chip"><span class="dot" style="background:var(--lav)"></span>SEO <small id="seo"></small></span>
+  </div>
+</div>
+<div class="stage">
+  <div class="card browser"><div class="bar"><i></i><i></i><i></i></div><img src="../shots/home-desktop.png"></div>
+  <div class="phone"><img src="../shots/home-mobile.png"></div>
+  <span class="badge" style="left:0;bottom:8px">실제 스크린샷 · 데모 사이트</span>
+</div>
+</div><script>
+const h=D.pages["home-mobile"].median;
+kb.textContent=D.css.gzip_kb+" KB";
+a11y.textContent=h.accessibility+"/100"; bp.textContent=h.best_practices+"/100"; seo.textContent=h.seo+"/100";
+</script></body></html>
